@@ -1,15 +1,9 @@
-Welcome to the C wiki!
+### Command in cmd windows
 
-## Command in cmd windows
-
-1 Go one folder up, use
-                            "C:/.../"Any folder in C"> cd.."
-
-2 Change the drive from
-"C:/>"
-to
-"D:/>"
-                            "C:/>"
+- Go one folder up, use
+  - "C:/.../"Any folder in C"> cd.."
+- Change the drive from
+  - "C:/>" __*to*__ "D:/>" *:* "C:/>"
 
 3 Change the drive from
 "C:/.../"Any folder in C">"
